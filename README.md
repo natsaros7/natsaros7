@@ -1,78 +1,55 @@
 <p align="center">
-<img src="docs/images/banner.svg" width="100%" alt="Nikos Atsaros, Solutions Architect and Tech Lead">
-<br/>
-<a href="https://github.com/natsaros7">
-    <img src="https://readme-typing-svg.demolab.com?font=Georgia&size=18&duration=2000&pause=100&multiline=true&width=600&height=55&lines=Solutions+Architect+%2B+Tech+Lead+%E2%80%94+13+years+of+Java;Distributed+systems+%7C+Cloud-native+%7C+AI-assisted+engineering" alt="Typing SVG" />
-</a>
-<br/>
-
-<a href="https://www.linkedin.com/in/nikosatsaros/">
-    <img src="https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=linkedin">
-</a>
-<a href="mailto:natsaros@gmail.com">
-    <img src="https://img.shields.io/badge/-Email-red?style=flat-square&logo=gmail&logoColor=white">
-</a>
-<img src="https://img.shields.io/badge/Athens-Greece-0D5EAF?style=flat-square">
-
-<br/>
-
-<a href="https://github.com/natsaros7">
-    <img src="https://github-stats-alpha.vercel.app/api?username=natsaros7&cc=22272e&tc=37BCF6&ic=fff&bc=0000">
-</a>
+  <img src="docs/images/banner.svg" width="100%" alt="Nikos Atsaros, Solutions Architect and Tech Lead">
 </p>
 
-* 🏛️ Solutions Architect & Tech Lead at **Accenture** (formerly ARHS Developments). I lead the architecture of a reference-data platform for an EU agency's large-scale interoperability systems.
-* 🚗 Before that: 7.5 years on a major automotive OEM's production vehicle security-token platform, from developer to co-lead of a 9-person team. I split the monolith into modules over many releases and never stopped shipping.
-* 🧭 How I work: measure a baseline first, add tests before I change behaviour, and keep the build green at every step. I record decisions in ADRs, so the reason stays with the code.
-* 🤖 I use AI coding agents every day through a spec-first, gated workflow: one model plans, one builds, and checks plus an independent reviewer run before any merge. [Specter](https://github.com/natsaros7/specter) is the public part of it.
-* 💬 Ask me about Java and Spring, gRPC and Kafka, refactoring big legacy systems, or OpenShift.
+<p align="center">
+  <b>Solutions Architect & Tech Lead</b> · 13 years of Java and distributed systems · Athens, Greece
+</p>
 
-<div align="center">
+<p align="center">
+  <a href="https://www.linkedin.com/in/nikosatsaros/"><img src="https://img.shields.io/badge/LinkedIn-nikosatsaros-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:natsaros@gmail.com"><img src="https://img.shields.io/badge/Email-natsaros%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+</p>
 
-### 🖥️ Projects
+### About me
 
-<table style="table-layout:fixed;width:100%">
-<tr><th colspan="3">Open source</th></tr>
-<tr><th width="40%">Title</th><th width="12%">Stars</th><th width="48%">Tech</th></tr>
-<tr><td><a href="https://github.com/natsaros7/specter">Specter</a><br/><sub>Specs that don't go stale: a spec-first workflow for any AI coding agent</sub></td><td><img alt="Stars" src="https://img.shields.io/github/stars/natsaros7/specter?style=flat-square&labelColor=black"/></td><td><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/Shell-4EAA25?style=flat-square&logo=gnubash&logoColor=white"/> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/></td></tr>
-<tr><td><a href="https://github.com/natsaros7/purge">Purge (JARVIS)</a><br/><sub>HUD-style system health monitor for macOS</sub></td><td><img alt="Stars" src="https://img.shields.io/github/stars/natsaros7/purge?style=flat-square&labelColor=black"/></td><td><img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/> <img src="https://img.shields.io/badge/macOS-000000?style=flat-square&logo=apple&logoColor=white"/></td></tr>
-</table>
+I'm a Solutions Architect and Tech Lead at [Accenture](https://www.accenture.com/). I lead the architecture of a reference-data platform for an EU agency's large-scale interoperability systems. The platform serves central systems and the national systems of 27 Member States. I took over the architecture in October 2025, and the team has shipped 10 releases in the 12 months since.
 
-<table style="table-layout:fixed;width:100%">
-<tr><th colspan="3">Proofs of concept</th></tr>
-<tr><th width="40%">Title</th><th width="12%">Stars</th><th width="48%">Tech</th></tr>
-<tr><td><a href="https://github.com/natsaros7/orderplacementwithqueue">Order placement over JMS</a><br/><sub>Spring Boot services that talk over ActiveMQ</sub></td><td><img alt="Stars" src="https://img.shields.io/github/stars/natsaros7/orderplacementwithqueue?style=flat-square&labelColor=black"/></td><td><img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/> <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/> <img src="https://img.shields.io/badge/ActiveMQ-D22128?style=flat-square&logo=apache&logoColor=white"/></td></tr>
-<tr><td><a href="https://github.com/natsaros7/orderplacementwithevents">Order placement with events</a><br/><sub>The same flow with Spring application events</sub></td><td><img alt="Stars" src="https://img.shields.io/github/stars/natsaros7/orderplacementwithevents?style=flat-square&labelColor=black"/></td><td><img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/> <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/></td></tr>
-</table>
+Before that, I spent 7.5 years on a major automotive OEM's production vehicle security-token platform. I joined as a developer and left as co-lead of a 9-person backend team. That platform had 134 releases while I was on it.
 
-### 🧰 Tech I use at work
+Most of that work lives in client repositories, so you won't find it here. Some of what I've built:
 
-<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/>
-<img src="https://img.shields.io/badge/Jakarta_EE-F7901E?style=flat-square&logo=jakartaee&logoColor=white"/>
-<img src="https://img.shields.io/badge/gRPC-244c5a?style=flat-square&logo=grpc&logoColor=white"/>
-<img src="https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white"/>
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white"/>
-<img src="https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white"/>
-<img src="https://img.shields.io/badge/OpenShift-EE0000?style=flat-square&logo=redhatopenshift&logoColor=white"/>
-<img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white"/>
-<img src="https://img.shields.io/badge/Helm-0F1689?style=flat-square&logo=helm&logoColor=white"/>
-<img src="https://img.shields.io/badge/Argo_CD-EF7B4D?style=flat-square&logo=argo&logoColor=white"/>
-<img src="https://img.shields.io/badge/OpenTelemetry-000000?style=flat-square&logo=opentelemetry&logoColor=white"/>
-<img src="https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white"/>
-<img src="https://img.shields.io/badge/Keycloak-4D4D4D?style=flat-square&logo=keycloak&logoColor=white"/>
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
+### What I've built
 
-</div>
+* I split a monolith into modules while releases kept shipping. I added API modules per domain, removed dependencies that pointed the wrong way, and split a shared domain library over 11 iterations, with the build green after each one.
+* I restructured transaction boundaries across 8 domains. Before each step I pinned the current behaviour with regression tests, and along the way we found and fixed 17 latent defects, such as events sent before their transaction committed.
+* I baselined performance against the client's NFRs. An 8-hour soak test ran with zero errors and a p95 of 133 ms against a 1 s target; I then designed the full-volume benchmark.
+* I added distributed tracing across gRPC and Kafka, and moved audit events to a direct, buffered pipeline into the client's SIEM, running both paths in parallel before the cutover.
+* I restructured the tests for a suite that grew past 10,900 tests: shared test-data builders, and system tests separated from integration tests.
 
-<details>
-<summary>📈 Stats</summary>
-<br>
+### How I work
 
-![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=natsaros7&theme=dracula)
-![](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=natsaros7&theme=dracula)
-![](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=natsaros7&theme=dracula)
+I measure before I change anything, add regression tests before I touch behaviour, and keep the build green at every step. I record decisions in ADRs, so the reason stays with the code.
 
-</details>
+I also use AI coding agents every day, through a spec-first workflow. The strongest model plans, a cheaper model builds, and deterministic checks plus an independent reviewer agent run before anything merges. [Specter](https://github.com/natsaros7/specter) is the public part of that workflow.
+
+### Open source
+
+| Project | Description |
+|---------|-------------|
+| [**Specter**](https://github.com/natsaros7/specter) | Specs that don't go stale. A spec-first workflow for any AI coding agent: clone it, paste one line, and your agent sets it up. |
+| [**Purge**](https://github.com/natsaros7/purge) | A HUD-style system health monitor for macOS, in TypeScript. |
+| [**Order placement over JMS**](https://github.com/natsaros7/orderplacementwithqueue) | Proof of concept: order placement across Spring Boot services over ActiveMQ. |
+| [**Order placement with events**](https://github.com/natsaros7/orderplacementwithevents) | The same flow with Spring application events, for comparison. |
+
+### Tech I use
+
+**Core:** Java 17/21, Spring Boot, Jakarta EE, Hibernate/JPA, gRPC, Kafka, JMS<br>
+**Data:** PostgreSQL, Redis, Oracle, OpenSearch, Flyway/Liquibase<br>
+**Platform:** OpenShift, Kubernetes, Helm, Istio, Argo CD, Jenkins<br>
+**Observability and identity:** OpenTelemetry, Grafana, Prometheus, Loki, Tempo, Keycloak<br>
+**Also:** TypeScript, React, Next.js
+
+### Get in touch
+
+Ask me about refactoring large legacy Java systems, gRPC and Kafka integration design, or running OpenShift in regulated environments. The best way to reach me is [LinkedIn](https://www.linkedin.com/in/nikosatsaros/).
