@@ -1,8 +1,8 @@
 <p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=160&section=header&text=Nikos%20Atsaros&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Solutions%20Architect%20%26%20Tech%20Lead&descSize=16&descAlignY=60" width="100%" alt="Nikos Atsaros">
+<img src="docs/images/banner.svg" width="100%" alt="Nikos Atsaros, Solutions Architect and Tech Lead">
 <br/>
 <a href="https://github.com/natsaros7">
-    <img src="https://readme-typing-svg.demolab.com?font=Georgia&size=18&duration=2000&pause=100&multiline=true&width=600&height=80&lines=Nikos+Atsaros;Solutions+Architect+%2B+Tech+Lead+%E2%80%94+13+years+of+Java;Distributed+systems+%7C+Cloud-native+%7C+AI-assisted+engineering" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Georgia&size=18&duration=2000&pause=100&multiline=true&width=600&height=55&lines=Solutions+Architect+%2B+Tech+Lead+%E2%80%94+13+years+of+Java;Distributed+systems+%7C+Cloud-native+%7C+AI-assisted+engineering" alt="Typing SVG" />
 </a>
 <br/>
 
