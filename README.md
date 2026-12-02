@@ -12,8 +12,6 @@
   </samp>
 </p>
 
-### TL;DR
-
 - 🏛️ Solutions Architect & Tech Lead at [Accenture](https://www.accenture.com/), on an EU-scale interoperability platform
 - 🚗 Before that, 7.5 years on an automotive OEM's vehicle security platform, from developer to co-lead
 - 🧭 I measure before I change anything, add tests before I touch behaviour, and record decisions in ADRs
