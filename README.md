@@ -23,6 +23,7 @@
 | | |
 |---|---|
 | [**Specter**](https://github.com/natsaros7/specter) | Specs that don't go stale: a spec-first workflow for any AI coding agent |
+| [**URL shortener**](https://github.com/natsaros7/url-shortener) | System-design lab #1: grown in measured stages, from one service toward CQRS and events |
 | [**Purge**](https://github.com/natsaros7/purge) | A HUD-style system health monitor for macOS |
 | [**Order placement over JMS**](https://github.com/natsaros7/orderplacementwithqueue) | Spring Boot services that talk over ActiveMQ |
 | [**Order placement with events**](https://github.com/natsaros7/orderplacementwithevents) | The same flow with Spring application events |
